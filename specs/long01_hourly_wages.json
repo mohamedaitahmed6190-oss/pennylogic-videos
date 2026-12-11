@@ -1,0 +1,918 @@
+{
+ "format": "landscape",
+ "title": "What $15 to $50 an Hour Really Adds Up To (Full Paycheck Math)",
+ "math_check": "$15/h: 600/wk, 31200/yr, 2600.00/mo, save 520.00, 10k in 19.2 mo; $20/h: 800/wk, 41600/yr, 3466.67/mo, save 693.33, 10k in 14.4 mo; $25/h: 1000/wk, 52000/yr, 4333.33/mo, save 866.67, 10k in 11.5 mo; $30/h: 1200/wk, 62400/yr, 5200.00/mo, save 1040.00, 10k in 9.6 mo; $40/h: 1600/wk, 83200/yr, 6933.33/mo, save 1386.67, 10k in 7.2 mo; $50/h: 2000/wk, 104000/yr, 8666.67/mo, save 1733.33, 10k in 5.8 mo",
+ "scenes": [
+  {
+   "voice": "What does your hourly wage really add up to? Let's do the math for fifteen, twenty, twenty five, thirty, forty, and fifty dollars an hour.",
+   "broll": "w_office_entrance",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "What does your hourly wage",
+     "size": 80,
+     "y": 330,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "really add up to?",
+     "size": 80,
+     "y": 440,
+     "color": "white",
+     "at": 0.6
+    },
+    {
+     "text": "$15  $20  $25  $30  $40  $50",
+     "size": 110,
+     "y": 640,
+     "color": "lime",
+     "at": 3.11,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Quick rules. We assume forty hours a week, fifty two weeks a year, and every number is before tax.",
+   "broll": "w_money_counting_1",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "40 hours a week",
+     "size": 90,
+     "y": 380,
+     "color": "white",
+     "at": 2.37
+    },
+    {
+     "text": "52 weeks a year",
+     "size": 90,
+     "y": 510,
+     "color": "white",
+     "at": 4.22
+    },
+    {
+     "text": "Before tax",
+     "size": 100,
+     "y": 680,
+     "color": "lime",
+     "at": 5.71,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Then we split each paycheck with the fifty thirty twenty rule. Half for needs, thirty percent for wants, and twenty percent for savings.",
+   "broll": "w_calc_notes",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "The 50/30/20 rule",
+     "size": 100,
+     "y": 330,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "50%  Needs",
+     "size": 80,
+     "y": 500,
+     "color": "white",
+     "at": 4.59
+    },
+    {
+     "text": "30%  Wants",
+     "size": 80,
+     "y": 610,
+     "color": "white",
+     "at": 5.71
+    },
+    {
+     "text": "20%  Savings",
+     "size": 90,
+     "y": 740,
+     "color": "lime",
+     "at": 7.56,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Paycheck number one. fifteen dollars an hour.",
+   "broll": "w_money_hundreds",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "Paycheck #1",
+     "size": 60,
+     "y": 380,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "text": "$15 an hour",
+     "size": 170,
+     "y": 620,
+     "color": "lime",
+     "at": 1.26,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "That's six hundred dollars a week, and thirty one thousand two hundred dollars a year.",
+   "broll": "w_glass_building",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "$600 a week",
+     "size": 90,
+     "y": 400,
+     "color": "white",
+     "at": 0.52
+    },
+    {
+     "count": [
+      600,
+      31200
+     ],
+     "fmt": "${:,.0f}",
+     "size": 170,
+     "y": 640,
+     "color": "lime",
+     "at": 2.74,
+     "pop": true
+    },
+    {
+     "text": "a year, before tax",
+     "size": 56,
+     "y": 740,
+     "color": "white",
+     "bold": false,
+     "at": 2.74
+    }
+   ]
+  },
+  {
+   "voice": "That's two thousand six hundred a month. Fifty thirty twenty gives one thousand three hundred for needs, seven hundred and eighty for wants, and five hundred and twenty to save.",
+   "broll": "w_calc_phone",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "$2,600 a month",
+     "size": 100,
+     "y": 330,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "Needs   $1,300",
+     "size": 76,
+     "y": 500,
+     "color": "white",
+     "at": 5.34
+    },
+    {
+     "text": "Wants   $780",
+     "size": 76,
+     "y": 610,
+     "color": "white",
+     "at": 6.82
+    },
+    {
+     "text": "Save   $520",
+     "size": 96,
+     "y": 750,
+     "color": "lime",
+     "at": 8.3,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Save five hundred and twenty a month, and you reach ten thousand dollars in about nineteen months.",
+   "broll": "w_money_counting_2",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "$520 a month saved",
+     "size": 80,
+     "y": 400,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "= $10,000",
+     "size": 150,
+     "y": 620,
+     "color": "lime",
+     "at": 3.48,
+     "pop": true
+    },
+    {
+     "text": "in about 19 months",
+     "size": 64,
+     "y": 730,
+     "color": "white",
+     "bold": false,
+     "at": 3.48
+    }
+   ]
+  },
+  {
+   "voice": "Paycheck number two. twenty dollars an hour.",
+   "broll": "w_calc_pencil",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "Paycheck #2",
+     "size": 60,
+     "y": 380,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "text": "$20 an hour",
+     "size": 170,
+     "y": 620,
+     "color": "lime",
+     "at": 1.26,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "That's eight hundred dollars a week, and forty one thousand six hundred dollars a year.",
+   "broll": "w_city_crowd",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "$800 a week",
+     "size": 90,
+     "y": 400,
+     "color": "white",
+     "at": 0.52
+    },
+    {
+     "count": [
+      800,
+      41600
+     ],
+     "fmt": "${:,.0f}",
+     "size": 170,
+     "y": 640,
+     "color": "lime",
+     "at": 2.74,
+     "pop": true
+    },
+    {
+     "text": "a year, before tax",
+     "size": 56,
+     "y": 740,
+     "color": "white",
+     "bold": false,
+     "at": 2.74
+    }
+   ]
+  },
+  {
+   "voice": "That's about three thousand four hundred and sixty seven a month. Fifty thirty twenty gives one thousand seven hundred and thirty three for needs, one thousand and forty for wants, and six hundred and ninety three to save.",
+   "broll": "w_money_counting_3",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "\u2248 $3,467 a month",
+     "size": 100,
+     "y": 330,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "Needs   $1,733",
+     "size": 76,
+     "y": 500,
+     "color": "white",
+     "at": 5.34
+    },
+    {
+     "text": "Wants   $1,040",
+     "size": 76,
+     "y": 610,
+     "color": "white",
+     "at": 6.82
+    },
+    {
+     "text": "Save   $693",
+     "size": 96,
+     "y": 750,
+     "color": "lime",
+     "at": 8.3,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Save six hundred and ninety three a month, and you reach ten thousand dollars in about fourteen months.",
+   "broll": "w_passageway",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "$693 a month saved",
+     "size": 80,
+     "y": 400,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "= $10,000",
+     "size": 150,
+     "y": 620,
+     "color": "lime",
+     "at": 3.48,
+     "pop": true
+    },
+    {
+     "text": "in about 14 months",
+     "size": 64,
+     "y": 730,
+     "color": "white",
+     "bold": false,
+     "at": 3.48
+    }
+   ]
+  },
+  {
+   "voice": "Paycheck number three. twenty five dollars an hour.",
+   "broll": "w_budget_worry",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "Paycheck #3",
+     "size": 60,
+     "y": 380,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "text": "$25 an hour",
+     "size": 170,
+     "y": 620,
+     "color": "lime",
+     "at": 1.26,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "That's one thousand dollars a week, and fifty two thousand dollars a year.",
+   "broll": "w_office_entrance",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "$1,000 a week",
+     "size": 90,
+     "y": 400,
+     "color": "white",
+     "at": 0.52
+    },
+    {
+     "count": [
+      1000,
+      52000
+     ],
+     "fmt": "${:,.0f}",
+     "size": 170,
+     "y": 640,
+     "color": "lime",
+     "at": 2.74,
+     "pop": true
+    },
+    {
+     "text": "a year, before tax",
+     "size": 56,
+     "y": 740,
+     "color": "white",
+     "bold": false,
+     "at": 2.74
+    }
+   ]
+  },
+  {
+   "voice": "That's about four thousand three hundred and thirty three a month. Fifty thirty twenty gives two thousand one hundred and sixty seven for needs, one thousand three hundred for wants, and eight hundred and sixty seven to save.",
+   "broll": "w_money_counting_1",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "\u2248 $4,333 a month",
+     "size": 100,
+     "y": 330,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "Needs   $2,167",
+     "size": 76,
+     "y": 500,
+     "color": "white",
+     "at": 5.34
+    },
+    {
+     "text": "Wants   $1,300",
+     "size": 76,
+     "y": 610,
+     "color": "white",
+     "at": 6.82
+    },
+    {
+     "text": "Save   $867",
+     "size": 96,
+     "y": 750,
+     "color": "lime",
+     "at": 8.3,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Save eight hundred and sixty seven a month, and you reach ten thousand dollars in about twelve months.",
+   "broll": "w_calc_notes",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "$867 a month saved",
+     "size": 80,
+     "y": 400,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "= $10,000",
+     "size": 150,
+     "y": 620,
+     "color": "lime",
+     "at": 3.48,
+     "pop": true
+    },
+    {
+     "text": "in about 12 months",
+     "size": 64,
+     "y": 730,
+     "color": "white",
+     "bold": false,
+     "at": 3.48
+    }
+   ]
+  },
+  {
+   "voice": "Paycheck number four. thirty dollars an hour.",
+   "broll": "w_money_hundreds",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "Paycheck #4",
+     "size": 60,
+     "y": 380,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "text": "$30 an hour",
+     "size": 170,
+     "y": 620,
+     "color": "lime",
+     "at": 1.26,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "That's one thousand two hundred dollars a week, and sixty two thousand four hundred dollars a year.",
+   "broll": "w_glass_building",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "$1,200 a week",
+     "size": 90,
+     "y": 400,
+     "color": "white",
+     "at": 0.52
+    },
+    {
+     "count": [
+      1200,
+      62400
+     ],
+     "fmt": "${:,.0f}",
+     "size": 170,
+     "y": 640,
+     "color": "lime",
+     "at": 2.74,
+     "pop": true
+    },
+    {
+     "text": "a year, before tax",
+     "size": 56,
+     "y": 740,
+     "color": "white",
+     "bold": false,
+     "at": 2.74
+    }
+   ]
+  },
+  {
+   "voice": "That's five thousand two hundred a month. Fifty thirty twenty gives two thousand six hundred for needs, one thousand five hundred and sixty for wants, and one thousand and forty to save.",
+   "broll": "w_calc_phone",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "$5,200 a month",
+     "size": 100,
+     "y": 330,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "Needs   $2,600",
+     "size": 76,
+     "y": 500,
+     "color": "white",
+     "at": 5.34
+    },
+    {
+     "text": "Wants   $1,560",
+     "size": 76,
+     "y": 610,
+     "color": "white",
+     "at": 6.82
+    },
+    {
+     "text": "Save   $1,040",
+     "size": 96,
+     "y": 750,
+     "color": "lime",
+     "at": 8.3,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Save one thousand and forty a month, and you reach ten thousand dollars in about ten months.",
+   "broll": "w_money_counting_2",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "$1,040 a month saved",
+     "size": 80,
+     "y": 400,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "= $10,000",
+     "size": 150,
+     "y": 620,
+     "color": "lime",
+     "at": 3.48,
+     "pop": true
+    },
+    {
+     "text": "in about 10 months",
+     "size": 64,
+     "y": 730,
+     "color": "white",
+     "bold": false,
+     "at": 3.48
+    }
+   ]
+  },
+  {
+   "voice": "Paycheck number five. forty dollars an hour.",
+   "broll": "w_calc_pencil",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "Paycheck #5",
+     "size": 60,
+     "y": 380,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "text": "$40 an hour",
+     "size": 170,
+     "y": 620,
+     "color": "lime",
+     "at": 1.26,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "That's one thousand six hundred dollars a week, and eighty three thousand two hundred dollars a year.",
+   "broll": "w_city_crowd",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "$1,600 a week",
+     "size": 90,
+     "y": 400,
+     "color": "white",
+     "at": 0.52
+    },
+    {
+     "count": [
+      1600,
+      83200
+     ],
+     "fmt": "${:,.0f}",
+     "size": 170,
+     "y": 640,
+     "color": "lime",
+     "at": 2.74,
+     "pop": true
+    },
+    {
+     "text": "a year, before tax",
+     "size": 56,
+     "y": 740,
+     "color": "white",
+     "bold": false,
+     "at": 2.74
+    }
+   ]
+  },
+  {
+   "voice": "That's about six thousand nine hundred and thirty three a month. Fifty thirty twenty gives three thousand four hundred and sixty seven for needs, two thousand and eighty for wants, and one thousand three hundred and eighty seven to save.",
+   "broll": "w_money_counting_3",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "\u2248 $6,933 a month",
+     "size": 100,
+     "y": 330,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "Needs   $3,467",
+     "size": 76,
+     "y": 500,
+     "color": "white",
+     "at": 5.34
+    },
+    {
+     "text": "Wants   $2,080",
+     "size": 76,
+     "y": 610,
+     "color": "white",
+     "at": 6.82
+    },
+    {
+     "text": "Save   $1,387",
+     "size": 96,
+     "y": 750,
+     "color": "lime",
+     "at": 8.3,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Save one thousand three hundred and eighty seven a month, and you reach ten thousand dollars in about seven months.",
+   "broll": "w_passageway",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "$1,387 a month saved",
+     "size": 80,
+     "y": 400,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "= $10,000",
+     "size": 150,
+     "y": 620,
+     "color": "lime",
+     "at": 3.48,
+     "pop": true
+    },
+    {
+     "text": "in about 7 months",
+     "size": 64,
+     "y": 730,
+     "color": "white",
+     "bold": false,
+     "at": 3.48
+    }
+   ]
+  },
+  {
+   "voice": "Paycheck number six. fifty dollars an hour.",
+   "broll": "w_budget_worry",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "Paycheck #6",
+     "size": 60,
+     "y": 380,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "text": "$50 an hour",
+     "size": 170,
+     "y": 620,
+     "color": "lime",
+     "at": 1.26,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "That's two thousand dollars a week, and one hundred and four thousand dollars a year.",
+   "broll": "w_office_entrance",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "$2,000 a week",
+     "size": 90,
+     "y": 400,
+     "color": "white",
+     "at": 0.52
+    },
+    {
+     "count": [
+      2000,
+      104000
+     ],
+     "fmt": "${:,.0f}",
+     "size": 170,
+     "y": 640,
+     "color": "lime",
+     "at": 2.74,
+     "pop": true
+    },
+    {
+     "text": "a year, before tax",
+     "size": 56,
+     "y": 740,
+     "color": "white",
+     "bold": false,
+     "at": 2.74
+    }
+   ]
+  },
+  {
+   "voice": "That's about eight thousand six hundred and sixty seven a month. Fifty thirty twenty gives four thousand three hundred and thirty three for needs, two thousand six hundred for wants, and one thousand seven hundred and thirty three to save.",
+   "broll": "w_money_counting_1",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "\u2248 $8,667 a month",
+     "size": 100,
+     "y": 330,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "Needs   $4,333",
+     "size": 76,
+     "y": 500,
+     "color": "white",
+     "at": 5.34
+    },
+    {
+     "text": "Wants   $2,600",
+     "size": 76,
+     "y": 610,
+     "color": "white",
+     "at": 6.82
+    },
+    {
+     "text": "Save   $1,733",
+     "size": 96,
+     "y": 750,
+     "color": "lime",
+     "at": 8.3,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Save one thousand seven hundred and thirty three a month, and you reach ten thousand dollars in about six months.",
+   "broll": "w_calc_notes",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "$1,733 a month saved",
+     "size": 80,
+     "y": 400,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "= $10,000",
+     "size": 150,
+     "y": 620,
+     "color": "lime",
+     "at": 3.48,
+     "pop": true
+    },
+    {
+     "text": "in about 6 months",
+     "size": 64,
+     "y": 730,
+     "color": "white",
+     "bold": false,
+     "at": 3.48
+    }
+   ]
+  },
+  {
+   "voice": "Here's the big picture. Going from fifteen to fifty dollars an hour cuts the time to ten thousand dollars from about nineteen months to about six.",
+   "broll": "w_money_hundreds",
+   "min": 4,
+   "elements": [
+    {
+     "text": "Time to $10,000 (saving 20%)",
+     "size": 70,
+     "y": 250,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "$15/hr   19 months",
+     "size": 62,
+     "y": 360,
+     "color": "lime",
+     "at": 3.11
+    },
+    {
+     "text": "$20/hr   14 months",
+     "size": 62,
+     "y": 455,
+     "color": "white",
+     "at": 3.61
+    },
+    {
+     "text": "$25/hr   12 months",
+     "size": 62,
+     "y": 550,
+     "color": "white",
+     "at": 4.109999999999999
+    },
+    {
+     "text": "$30/hr   10 months",
+     "size": 62,
+     "y": 645,
+     "color": "white",
+     "at": 4.609999999999999
+    },
+    {
+     "text": "$40/hr   7 months",
+     "size": 62,
+     "y": 740,
+     "color": "white",
+     "at": 5.109999999999999
+    },
+    {
+     "text": "$50/hr   6 months",
+     "size": 62,
+     "y": 835,
+     "color": "lime",
+     "at": 5.609999999999999
+    }
+   ]
+  },
+  {
+   "voice": "The raise matters, but so does the habit. Saving twenty percent at any wage gets you there. If this helped, subscribe to Penny Logic for more money math.",
+   "broll": "w_glass_building",
+   "min": 2.5,
+   "elements": [
+    {
+     "text": "The raise matters.",
+     "size": 90,
+     "y": 400,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "The habit matters more.",
+     "size": 90,
+     "y": 530,
+     "color": "lime",
+     "at": 3.11,
+     "pop": true
+    },
+    {
+     "text": "Subscribe @PennyLogicMath",
+     "size": 60,
+     "y": 720,
+     "color": "soft",
+     "at": 7.56
+    }
+   ]
+  }
+ ]
+}

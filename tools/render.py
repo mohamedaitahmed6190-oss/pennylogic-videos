@@ -24,6 +24,8 @@ Spec format (JSON):
 - colors: white, lime, soft. y is the text baseline (frame is 1080x1920).
 - Scene length = narration length + 0.5 s (at least "min" seconds, default 2.5).
 - The last scene should be the outro (follow call to action).
+- "format": "landscape" makes a 1920x1080 long-form video (y values then use a 1080-high frame;
+  use the w_* clips in broll/ for landscape).
 - Optional real footage: "broll": "<name>" on a scene (a file in broll/, without .mp4).
   A green tint is laid over the clip so the text stays readable. Credits for the clips used
   are written next to the output as <out>.credits.txt -- paste them in the YouTube description.
@@ -135,7 +137,10 @@ def music(dur, pops, path):
 
 
 def main(spec_path, out_path):
+    global W, H
     spec = json.load(open(spec_path))
+    if spec.get("format") == "landscape":
+        W, H = 1920, 1080
     tmp = tempfile.mkdtemp()
     scenes, start, pops, voices = [], 0.0, [], []
     for i, sc in enumerate(spec["scenes"]):
@@ -182,7 +187,7 @@ def main(spec_path, out_path):
         else:
             ctx.set_source_rgb(*BG); ctx.paint()
         ctx.set_source_rgba(*COLORS["lime"], 0.9); ctx.rectangle(0, 0, W * t / dur, 14); ctx.fill()
-        draw_text(ctx, "PENNY LOGIC", 40, 1700, "soft", alpha=0.7)
+        draw_text(ctx, "PENNY LOGIC", 40 if H > W else 30, int(H * 0.885) if H > W else H - 45, "soft", alpha=0.7)
         for s, e, sc in scenes:
             if s <= t < e:
                 lt = t - s
