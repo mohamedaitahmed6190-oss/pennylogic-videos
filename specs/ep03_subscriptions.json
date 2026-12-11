@@ -1,0 +1,182 @@
+{
+ "title": "5 Subscriptions = $9,000. Here's the Math #shorts",
+ "math_check": "5 subs x $15 = $75/mo; x12 = $900/yr; x10 = $9,000 in 10 years; one cancelled = $15*12*10 = $1,800",
+ "scenes": [
+  {
+   "voice": "Five subscriptions could cost you nine thousand dollars.",
+   "broll": "work_laptop",
+   "elements": [
+    {
+     "text": "5 subscriptions",
+     "size": 120,
+     "y": 820,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "= $9,000?",
+     "size": 180,
+     "y": 1060,
+     "color": "lime",
+     "at": 1.6,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Streaming, music, cloud storage, an app, a gym. Say fifteen dollars each.",
+   "broll": "work_office",
+   "elements": [
+    {
+     "text": "Streaming \u00b7 Music \u00b7 Cloud",
+     "size": 70,
+     "y": 760,
+     "color": "white",
+     "at": 0.4
+    },
+    {
+     "text": "An app \u00b7 A gym",
+     "size": 70,
+     "y": 870,
+     "color": "white",
+     "at": 1.6
+    },
+    {
+     "text": "$15 each",
+     "size": 150,
+     "y": 1080,
+     "color": "lime",
+     "at": 3.0,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "That's seventy five dollars a month.",
+   "broll": "calculator_bills",
+   "elements": [
+    {
+     "text": "5 x $15",
+     "size": 80,
+     "y": 820,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "count": [
+      0,
+      75
+     ],
+     "fmt": "${:,.0f}",
+     "size": 230,
+     "y": 1060,
+     "color": "lime",
+     "at": 0.8,
+     "pop": true
+    },
+    {
+     "text": "a month",
+     "size": 64,
+     "y": 1190,
+     "color": "white",
+     "bold": false,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "voice": "Nine hundred dollars a year.",
+   "broll": "money_counting_2",
+   "elements": [
+    {
+     "text": "x 12 months",
+     "size": 80,
+     "y": 820,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "count": [
+      75,
+      900
+     ],
+     "fmt": "${:,.0f}",
+     "size": 230,
+     "y": 1060,
+     "color": "lime",
+     "at": 0.6,
+     "pop": true
+    },
+    {
+     "text": "a year",
+     "size": 64,
+     "y": 1190,
+     "color": "white",
+     "bold": false,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "voice": "And over ten years, nine thousand dollars.",
+   "broll": "money_counting_1",
+   "elements": [
+    {
+     "text": "x 10 years",
+     "size": 80,
+     "y": 820,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "count": [
+      900,
+      9000
+     ],
+     "fmt": "${:,.0f}",
+     "size": 230,
+     "y": 1060,
+     "color": "lime",
+     "at": 1.2,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Cancel just one you don't use, and you keep eighteen hundred dollars. Follow Penny Logic for more money math.",
+   "broll": "gold_coins_hand",
+   "elements": [
+    {
+     "text": "Cancel just 1",
+     "size": 90,
+     "y": 800,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "+$1,800",
+     "size": 180,
+     "y": 1030,
+     "color": "lime",
+     "at": 2.2,
+     "pop": true
+    },
+    {
+     "text": "kept over 10 years",
+     "size": 64,
+     "y": 1140,
+     "color": "white",
+     "bold": false,
+     "at": 2.2
+    },
+    {
+     "text": "Follow @PennyLogicMath",
+     "size": 58,
+     "y": 1320,
+     "color": "soft",
+     "at": 4.6
+    }
+   ]
+  }
+ ]
+}

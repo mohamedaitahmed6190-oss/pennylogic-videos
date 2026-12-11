@@ -1,0 +1,185 @@
+{
+ "title": "$20 an Hour = $41,600 a Year. Here's the Real Math #shorts",
+ "math_check": "20*40=800/wk; 800*52=41,600/yr; /12=3,466.67/mo; 50/30/20 = 1,733/1,040/693; 10,000/693.33=14.4 months",
+ "scenes": [
+  {
+   "voice": "Twenty dollars an hour. What does that really add up to?",
+   "broll": "work_laptop_home",
+   "elements": [
+    {
+     "text": "$20 an hour",
+     "size": 130,
+     "y": 820,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "= $41,600 a year?",
+     "size": 100,
+     "y": 1060,
+     "color": "lime",
+     "at": 1.6,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Twenty times forty hours is eight hundred dollars a week.",
+   "broll": "calculator_desk",
+   "elements": [
+    {
+     "text": "$20 x 40 hours",
+     "size": 80,
+     "y": 820,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "count": [
+      0,
+      800
+     ],
+     "fmt": "${:,.0f}",
+     "size": 230,
+     "y": 1060,
+     "color": "lime",
+     "at": 1.6,
+     "pop": true
+    },
+    {
+     "text": "a week",
+     "size": 64,
+     "y": 1190,
+     "color": "white",
+     "bold": false,
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "voice": "Times fifty two weeks, that's forty one thousand, six hundred a year, before tax.",
+   "broll": "money_counting_3",
+   "elements": [
+    {
+     "text": "x 52 weeks",
+     "size": 80,
+     "y": 820,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "count": [
+      800,
+      41600
+     ],
+     "fmt": "${:,.0f}",
+     "size": 200,
+     "y": 1060,
+     "color": "lime",
+     "at": 1.4,
+     "pop": true
+    },
+    {
+     "text": "a year, before tax",
+     "size": 64,
+     "y": 1190,
+     "color": "white",
+     "bold": false,
+     "at": 1.4
+    }
+   ]
+  },
+  {
+   "voice": "That's about three thousand, four hundred sixty seven a month.",
+   "broll": "calculator_notes",
+   "elements": [
+    {
+     "text": "Per month",
+     "size": 80,
+     "y": 820,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "text": "\u2248 $3,467",
+     "size": 210,
+     "y": 1060,
+     "color": "lime",
+     "at": 1.0,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "With the fifty thirty twenty rule: about seventeen thirty three for needs, ten forty for wants, and six ninety three to save.",
+   "broll": "money_banknotes",
+   "elements": [
+    {
+     "text": "50/30/20 rule",
+     "size": 100,
+     "y": 700,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "Needs   $1,733",
+     "size": 80,
+     "y": 900,
+     "color": "white",
+     "at": 2.4
+    },
+    {
+     "text": "Wants   $1,040",
+     "size": 80,
+     "y": 1030,
+     "color": "white",
+     "at": 4.0
+    },
+    {
+     "text": "Save   $693",
+     "size": 110,
+     "y": 1190,
+     "color": "lime",
+     "at": 5.4,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Save six ninety three a month, and you hit ten thousand dollars in about fourteen months. Follow Penny Logic for the next paycheck.",
+   "broll": "gold_coins_hand",
+   "elements": [
+    {
+     "text": "$693 a month saved",
+     "size": 80,
+     "y": 800,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "= $10,000",
+     "size": 160,
+     "y": 1010,
+     "color": "lime",
+     "at": 2.4,
+     "pop": true
+    },
+    {
+     "text": "in about 14 months",
+     "size": 70,
+     "y": 1120,
+     "color": "white",
+     "bold": false,
+     "at": 2.4
+    },
+    {
+     "text": "Follow @PennyLogicMath",
+     "size": 58,
+     "y": 1320,
+     "color": "soft",
+     "at": 5.0
+    }
+   ]
+  }
+ ]
+}
