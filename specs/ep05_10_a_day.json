@@ -4,7 +4,7 @@
  "scenes": [
   {
    "voice": "Ten dollars a day doesn't sound like much. It's thirty six thousand five hundred dollars.",
-   "broll": "money_counting_2",
+   "broll": "px_238826",
    "elements": [
     {
      "text": "$10 a day",
@@ -25,7 +25,7 @@
   },
   {
    "voice": "Lunch out, a snack, a ride across town. Ten dollars, gone.",
-   "broll": "work_laptop_home",
+   "broll": "px_136854",
    "elements": [
     {
      "text": "Lunch \u00b7 Snacks \u00b7 Rides",
@@ -46,7 +46,7 @@
   },
   {
    "voice": "That's about three hundred dollars a month.",
-   "broll": "calculator_desk",
+   "broll": "px_226306",
    "elements": [
     {
      "text": "x 30 days",
@@ -79,7 +79,7 @@
   },
   {
    "voice": "Three thousand six hundred fifty a year.",
-   "broll": "money_counting_3",
+   "broll": "px_29884",
    "elements": [
     {
      "text": "x 365 days",
@@ -112,7 +112,7 @@
   },
   {
    "voice": "And thirty six thousand five hundred over ten years. Before any interest.",
-   "broll": "money_banknotes",
+   "broll": "px_138315",
    "elements": [
     {
      "text": "x 10 years",
@@ -169,7 +169,8 @@
      "color": "soft",
      "at": 4.6
     }
-   ]
+   ],
+   "broll_query": "piggy bank"
   }
  ]
 }

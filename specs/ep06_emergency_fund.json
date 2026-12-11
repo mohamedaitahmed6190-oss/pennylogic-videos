@@ -4,7 +4,7 @@
  "scenes": [
   {
    "voice": "A common rule: keep three months of expenses for emergencies. Here is what that really means.",
-   "broll": "calculator_notes",
+   "broll": "px_177412",
    "elements": [
     {
      "text": "Emergency fund",
@@ -33,7 +33,7 @@
   },
   {
    "voice": "Say you spend three thousand dollars a month.",
-   "broll": "calculator_bills",
+   "broll": "px_217105",
    "elements": [
     {
      "text": "You spend",
@@ -62,7 +62,7 @@
   },
   {
    "voice": "Three months is nine thousand dollars.",
-   "broll": "money_counting_1",
+   "broll": "px_172891",
    "elements": [
     {
      "text": "x 3 months",
@@ -87,7 +87,7 @@
   },
   {
    "voice": "Save three hundred a month, and you get there in thirty months.",
-   "broll": "work_laptop",
+   "broll": "px_3145",
    "elements": [
     {
      "text": "Save $300 a month",
@@ -108,7 +108,7 @@
   },
   {
    "voice": "Save five hundred, and it's just eighteen months.",
-   "broll": "money_banknotes",
+   "broll": "px_389491",
    "elements": [
     {
      "text": "Save $500 a month",
@@ -129,7 +129,7 @@
   },
   {
    "voice": "Start small. Every month you save is a month of peace. Follow Penny Logic for more money math.",
-   "broll": "gold_coins_hand",
+   "broll": "px_227567",
    "elements": [
     {
      "text": "Start small.",

@@ -3,7 +3,8 @@
 Usage:
     python3 tools/fetch_broll.py specs/<name>.json
 
-For each scene that has "broll_query" (e.g. "counting cash", "grocery shopping"), this searches
+For each scene that has "broll_query" (1-2 literal words that must be in the clip's tags, e.g.
+"money", "calculator", "coffee", "laptop", "shopping"), this searches
 Pixabay videos, skips every clip already listed in broll/used.json, picks the first one with the
 right orientation (portrait for Shorts, landscape when the spec has "format": "landscape"),
 downloads and normalizes it into broll/px_<id>.mp4, sets the scene's "broll" to it, records it in
@@ -17,6 +18,7 @@ import json, os, subprocess, sys, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BROLL = os.path.join(ROOT, "broll")
+UA = "Mozilla/5.0 (PennyLogic video tools)"  # Pixabay refuses Python's default user agent
 
 
 def api_key():
@@ -36,27 +38,39 @@ def load(path, default):
 
 def search(key, q, page=1):
     url = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode(
-        {"key": key, "q": q, "per_page": 50, "page": page, "safesearch": "true", "video_type": "film"})
-    with urllib.request.urlopen(url, timeout=30) as r:
+        {"key": key, "q": q, "per_page": 50, "page": page, "safesearch": "true", "video_type": "film",
+         "order": "popular"})
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r).get("hits", [])
 
 
-def pick_file(hit, portrait):
-    best = None
-    for size in ("large", "medium", "small"):
-        v = hit.get("videos", {}).get(size) or {}
+def pick_file(hit, portrait, strict=True):
+    """Best file up to 4K. strict: orientation must match; else any file at least 1920 px wide/tall."""
+    vids = hit.get("videos", {})
+    for size in ("large", "medium"):
+        v = vids.get(size) or {}
         if not v.get("url"):
             continue
         w, h = v.get("width", 0), v.get("height", 0)
-        if portrait and h <= w:
+        if max(w, h) > 3840:
+            continue
+        if strict and ((portrait and h <= w) or (not portrait and w <= h)):
             return None
-        if not portrait and w <= h:
-            return None
-        if best is None or (size != "large" or w <= 2160):
-            best = v
-            if size in ("large", "medium") and max(w, h) <= 2160:
-                return v
-    return best
+        if not strict and max(w, h) < 1920:
+            continue
+        return v
+    return None
+
+
+STOP = {"a", "an", "the", "of", "on", "in", "at", "and", "with", "for", "to", "up"}
+
+
+def relevant(hit, q):
+    """Every main word of the query must appear in the clip's tags (Pixabay search is loose)."""
+    tags = hit.get("tags", "").lower()
+    words = [w for w in q.lower().split() if w not in STOP]
+    return all(w.rstrip("s") in tags for w in words)
 
 
 def main(spec_path):
@@ -72,7 +86,7 @@ def main(spec_path):
         q = sc.get("broll_query")
         if not q:
             continue
-        chosen = None
+        chosen, fallback = None, None
         for page in (1, 2, 3):
             try:
                 hits = search(key, q, page)
@@ -80,20 +94,27 @@ def main(spec_path):
                 print("search failed:", q, e); break
             for hit in hits:
                 hid = str(hit["id"])
-                if hid in used or hid in taken_now:
+                if hid in used or hid in taken_now or hit.get("duration", 0) < 5 or not relevant(hit, q):
                     continue
                 f = pick_file(hit, portrait)
-                if f and hit.get("duration", 0) >= 5:
+                if f:
                     chosen = (hid, f, hit); break
+                if fallback is None:
+                    f2 = pick_file(hit, portrait, strict=False)
+                    if f2:
+                        fallback = (hid, f2, hit)
             if chosen or not hits:
                 break
+        chosen = chosen or fallback
         if not chosen:
             print(f"no new clip for '{q}', keeping {sc.get('broll')}")
             continue
         hid, f, hit = chosen
         name = f"px_{hid}"
         raw = os.path.join("/tmp", name + "_raw.mp4")
-        urllib.request.urlretrieve(f["url"], raw)
+        req = urllib.request.Request(f["url"], headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=120) as r, open(raw, "wb") as fh:
+            fh.write(r.read())
         subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-i", raw, "-t", "15", "-an", "-vf",
                         f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30",
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "28", "-pix_fmt", "yuv420p",

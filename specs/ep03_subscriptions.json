@@ -21,11 +21,12 @@
      "at": 1.6,
      "pop": true
     }
-   ]
+   ],
+   "broll_query": "remote control"
   },
   {
    "voice": "Streaming, music, cloud storage, an app, a gym. Say fifteen dollars each.",
-   "broll": "work_office",
+   "broll": "px_202987",
    "elements": [
     {
      "text": "Streaming \u00b7 Music \u00b7 Cloud",
@@ -82,7 +83,8 @@
      "bold": false,
      "at": 0.8
     }
-   ]
+   ],
+   "broll_query": "credit card"
   },
   {
    "voice": "Nine hundred dollars a year.",
@@ -115,11 +117,12 @@
      "bold": false,
      "at": 0.6
     }
-   ]
+   ],
+   "broll_query": "invoice"
   },
   {
    "voice": "And over ten years, nine thousand dollars.",
-   "broll": "money_counting_1",
+   "broll": "px_377143",
    "elements": [
     {
      "text": "x 10 years",
@@ -144,7 +147,7 @@
   },
   {
    "voice": "Cancel just one you don't use, and you keep eighteen hundred dollars. Follow Penny Logic for more money math.",
-   "broll": "gold_coins_hand",
+   "broll": "px_174003",
    "elements": [
     {
      "text": "Cancel just 1",

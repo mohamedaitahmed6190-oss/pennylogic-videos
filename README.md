@@ -21,6 +21,16 @@ Set `"broll": "<name>"` on each scene; the renderer lays a green tint over the c
 photographers. `broll/credits.json` lists every clip and its source. Pick clips that match the
 scene (money, calculator, work/laptop, gold coins) and vary them between scenes.
 
+## Fresh clips for every video (Pixabay)
+
+Mohamed wants NEW footage in every video. Give each scene a `"broll_query"` of 1-2 literal words
+(they must appear in the clip's tags: "money", "coffee", "laptop", "piggy bank"...), then run
+`python3 tools/fetch_broll.py specs/<name>.json` before rendering. It never reuses a clip
+(`broll/used.json`). The key comes from the PRIVATE repo `pennylogic-secrets/pixabay_key.txt`
+(clone it next to this repo). Pixabay search is loose: ALWAYS make a contact sheet of the chosen
+clips and replace any that don't fit (fire, animals, landscapes for money topics...) by changing the
+query or using a Pexels clip from `broll/`.
+
 ## Publish
 
 1. Copy the MP4 into `uploads/` and push to `main`.

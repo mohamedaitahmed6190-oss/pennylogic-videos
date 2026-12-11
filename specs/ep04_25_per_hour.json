@@ -21,11 +21,12 @@
      "at": 1.6,
      "pop": true
     }
-   ]
+   ],
+   "broll_query": "construction worker"
   },
   {
    "voice": "Twenty five times forty hours is one thousand dollars a week.",
-   "broll": "calculator_notes",
+   "broll": "px_150771",
    "elements": [
     {
      "text": "$25 x 40 hours",
@@ -87,11 +88,12 @@
      "bold": false,
      "at": 1.4
     }
-   ]
+   ],
+   "broll_query": "wallet"
   },
   {
    "voice": "That's about four thousand, three hundred thirty three a month.",
-   "broll": "calculator_bills",
+   "broll": "px_217616",
    "elements": [
     {
      "text": "Per month",
@@ -112,7 +114,7 @@
   },
   {
    "voice": "With the fifty thirty twenty rule: about twenty one sixty seven for needs, thirteen hundred for wants, and eight sixty seven to save.",
-   "broll": "money_counting_2",
+   "broll": "px_1643",
    "elements": [
     {
      "text": "50/30/20 rule",
@@ -143,11 +145,12 @@
      "at": 5.4,
      "pop": true
     }
-   ]
+   ],
+   "broll_query": "shopping cart"
   },
   {
    "voice": "Save eight sixty seven a month, and you hit ten thousand dollars in about a year. Follow Penny Logic for the next paycheck.",
-   "broll": "gold_coins_hand",
+   "broll": "px_93550",
    "elements": [
     {
      "text": "$867 a month saved",
