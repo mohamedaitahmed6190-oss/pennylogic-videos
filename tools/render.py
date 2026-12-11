@@ -223,7 +223,7 @@ def main(spec_path, out_path):
                     "-movflags", "+faststart", out_path], check=True)
     if credits:
         with open(os.path.splitext(out_path)[0] + ".credits.txt", "w") as fh:
-            fh.write("Stock footage (Pexels): " + "; ".join(
+            fh.write("Stock footage (Pexels / Pixabay): " + "; ".join(
                 f"{c['photographer']} ({c['source']})" for c in credits) + "\n")
     print(f"done {out_path} {dur:.1f}s")
 

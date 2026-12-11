@@ -4,7 +4,7 @@
  "scenes": [
   {
    "voice": "Eighteen dollars an hour. What does that really add up to?",
-   "broll": "work_laptop",
+   "broll": "px_233387",
    "elements": [
     {
      "text": "$18 an hour",
@@ -25,7 +25,7 @@
   },
   {
    "voice": "Eighteen times forty hours is seven hundred twenty dollars a week.",
-   "broll": "calculator_desk",
+   "broll": "px_273923",
    "elements": [
     {
      "text": "$18 x 40 hours",
@@ -58,7 +58,7 @@
   },
   {
    "voice": "Times fifty two weeks: thirty seven thousand, four hundred forty dollars a year, before tax.",
-   "broll": "money_counting_3",
+   "broll": "px_227112",
    "elements": [
     {
      "text": "x 52 weeks",
@@ -91,7 +91,7 @@
   },
   {
    "voice": "That's about three thousand, one hundred twenty a month.",
-   "broll": "calculator_notes",
+   "broll": "px_233382",
    "elements": [
     {
      "text": "Per month",
@@ -112,7 +112,7 @@
   },
   {
    "voice": "With the fifty thirty twenty rule: fifteen sixty for needs, nine thirty six for wants, and six twenty four to save.",
-   "broll": "money_banknotes",
+   "broll": "px_36705",
    "elements": [
     {
      "text": "50/30/20 rule",
@@ -147,7 +147,7 @@
   },
   {
    "voice": "Save six twenty four a month, and you hit ten thousand dollars in about sixteen months. Follow Penny Logic for more.",
-   "broll": "gold_coins_hand",
+   "broll": "px_368623",
    "elements": [
     {
      "text": "$624 a month saved",
