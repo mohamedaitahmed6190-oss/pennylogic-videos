@@ -11,7 +11,7 @@ Newest at the bottom. Every new upload goes on the first free day that is at lea
 | 2026-12-15 | Start Investing at 20 vs 30: The $400K Difference | WozlWEjRuRY | (older) |
 | 2026-12-16 | 7 Money Rules Everyone Should Know (long-form, 14:00) | QKGHcv0YXdE | (older) |
 | 2026-12-18 | How Long to Save $10,000 on $20/Hour? | (uploading) | save10k |
-| 2026-12-19 | $15 an Hour = $31,200 a Year. Here's the Real Math | (uploading) | specs/ep01_15_per_hour.json |
+| 2026-12-19 | $15 an Hour = $31,200 a Year. Here's the Real Math | tajtA87AgF4 | specs/ep01_15_per_hour.json |
 
 Topics already covered (do not repeat): rule of 72, retire a millionaire, car loan 72 vs 48 months,
 15 vs 30 year mortgage, investing at 20 vs 30, minimum payment trap, 7 money rules, $5 coffee,
