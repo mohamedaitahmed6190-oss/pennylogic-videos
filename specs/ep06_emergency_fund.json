@@ -1,0 +1,159 @@
+{
+ "title": "Your Emergency Fund: $9,000? Here's the Math #shorts",
+ "math_check": "3 months x $3,000 expenses = $9,000; at $300/mo = 30 months; at $500/mo = 18 months",
+ "scenes": [
+  {
+   "voice": "A common rule: keep three months of expenses for emergencies. Here is what that really means.",
+   "broll": "calculator_notes",
+   "elements": [
+    {
+     "text": "Emergency fund",
+     "size": 120,
+     "y": 820,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "3 months",
+     "size": 180,
+     "y": 1060,
+     "color": "lime",
+     "at": 1.63,
+     "pop": true
+    },
+    {
+     "text": "of expenses",
+     "size": 64,
+     "y": 1180,
+     "color": "white",
+     "bold": false,
+     "at": 1.63
+    }
+   ]
+  },
+  {
+   "voice": "Say you spend three thousand dollars a month.",
+   "broll": "calculator_bills",
+   "elements": [
+    {
+     "text": "You spend",
+     "size": 80,
+     "y": 820,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "text": "$3,000",
+     "size": 230,
+     "y": 1060,
+     "color": "lime",
+     "at": 1.0,
+     "pop": true
+    },
+    {
+     "text": "a month",
+     "size": 64,
+     "y": 1190,
+     "color": "white",
+     "bold": false,
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "voice": "Three months is nine thousand dollars.",
+   "broll": "money_counting_1",
+   "elements": [
+    {
+     "text": "x 3 months",
+     "size": 80,
+     "y": 820,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "count": [
+      3000,
+      9000
+     ],
+     "fmt": "${:,.0f}",
+     "size": 230,
+     "y": 1060,
+     "color": "lime",
+     "at": 0.8,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Save three hundred a month, and you get there in thirty months.",
+   "broll": "work_laptop",
+   "elements": [
+    {
+     "text": "Save $300 a month",
+     "size": 90,
+     "y": 820,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "30 months",
+     "size": 200,
+     "y": 1060,
+     "color": "lime",
+     "at": 2.74,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Save five hundred, and it's just eighteen months.",
+   "broll": "money_banknotes",
+   "elements": [
+    {
+     "text": "Save $500 a month",
+     "size": 90,
+     "y": 820,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "18 months",
+     "size": 200,
+     "y": 1060,
+     "color": "lime",
+     "at": 2.0,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Start small. Every month you save is a month of peace. Follow Penny Logic for more money math.",
+   "broll": "gold_coins_hand",
+   "elements": [
+    {
+     "text": "Start small.",
+     "size": 110,
+     "y": 820,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "Every month counts.",
+     "size": 90,
+     "y": 980,
+     "color": "lime",
+     "at": 1.26,
+     "pop": true
+    },
+    {
+     "text": "Follow @PennyLogicMath",
+     "size": 58,
+     "y": 1320,
+     "color": "soft",
+     "at": 4.0
+    }
+   ]
+  }
+ ]
+}

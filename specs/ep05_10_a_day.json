@@ -1,0 +1,175 @@
+{
+ "title": "$10 a Day = $36,500. Here's the Math #shorts",
+ "math_check": "10*30=300/mo (30-day month); 10*365=3,650/yr; *10=36,500 in 10 years",
+ "scenes": [
+  {
+   "voice": "Ten dollars a day doesn't sound like much. It's thirty six thousand five hundred dollars.",
+   "broll": "money_counting_2",
+   "elements": [
+    {
+     "text": "$10 a day",
+     "size": 140,
+     "y": 820,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "= $36,500",
+     "size": 180,
+     "y": 1060,
+     "color": "lime",
+     "at": 2.74,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "Lunch out, a snack, a ride across town. Ten dollars, gone.",
+   "broll": "work_laptop_home",
+   "elements": [
+    {
+     "text": "Lunch \u00b7 Snacks \u00b7 Rides",
+     "size": 80,
+     "y": 820,
+     "color": "white",
+     "at": 0.4
+    },
+    {
+     "text": "$10",
+     "size": 230,
+     "y": 1080,
+     "color": "lime",
+     "at": 3.48,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "voice": "That's about three hundred dollars a month.",
+   "broll": "calculator_desk",
+   "elements": [
+    {
+     "text": "x 30 days",
+     "size": 80,
+     "y": 820,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "count": [
+      0,
+      300
+     ],
+     "fmt": "${:,.0f}",
+     "size": 230,
+     "y": 1060,
+     "color": "lime",
+     "at": 0.8,
+     "pop": true
+    },
+    {
+     "text": "a month",
+     "size": 64,
+     "y": 1190,
+     "color": "white",
+     "bold": false,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "voice": "Three thousand six hundred fifty a year.",
+   "broll": "money_counting_3",
+   "elements": [
+    {
+     "text": "x 365 days",
+     "size": 80,
+     "y": 820,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "count": [
+      300,
+      3650
+     ],
+     "fmt": "${:,.0f}",
+     "size": 230,
+     "y": 1060,
+     "color": "lime",
+     "at": 0.6,
+     "pop": true
+    },
+    {
+     "text": "a year",
+     "size": 64,
+     "y": 1190,
+     "color": "white",
+     "bold": false,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "voice": "And thirty six thousand five hundred over ten years. Before any interest.",
+   "broll": "money_banknotes",
+   "elements": [
+    {
+     "text": "x 10 years",
+     "size": 80,
+     "y": 820,
+     "color": "soft",
+     "at": 0
+    },
+    {
+     "count": [
+      3650,
+      36500
+     ],
+     "fmt": "${:,.0f}",
+     "size": 220,
+     "y": 1060,
+     "color": "lime",
+     "at": 1.0,
+     "pop": true
+    },
+    {
+     "text": "before any interest",
+     "size": 64,
+     "y": 1190,
+     "color": "white",
+     "bold": false,
+     "at": 2.6
+    }
+   ]
+  },
+  {
+   "voice": "Keep just half of it, and that's eighteen thousand two hundred fifty dollars. Follow Penny Logic for more money math.",
+   "broll": "gold_coins_hand",
+   "elements": [
+    {
+     "text": "Keep just half",
+     "size": 90,
+     "y": 800,
+     "color": "white",
+     "at": 0
+    },
+    {
+     "text": "$18,250",
+     "size": 190,
+     "y": 1040,
+     "color": "lime",
+     "at": 2.0,
+     "pop": true
+    },
+    {
+     "text": "Follow @PennyLogicMath",
+     "size": 58,
+     "y": 1320,
+     "color": "soft",
+     "at": 4.6
+    }
+   ]
+  }
+ ]
+}
