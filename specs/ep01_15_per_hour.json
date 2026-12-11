@@ -1,0 +1,54 @@
+{
+  "title": "$15 an Hour = $31,200 a Year. Here's the Real Math #shorts",
+  "math_check": "15*40=600/wk; 600*52=31,200/yr; 31,200/12=2,600/mo; 50/30/20 of 2,600 = 1,300/780/520; 10,000/520=19.2 months",
+  "scenes": [
+    {
+      "voice": "Fifteen dollars an hour. What does that really add up to?",
+      "elements": [
+        {"text": "$15 an hour", "size": 130, "y": 820, "color": "white", "at": 0.0},
+        {"text": "= $31,200 a year?", "size": 100, "y": 1060, "color": "lime", "at": 1.6, "pop": true}
+      ]
+    },
+    {
+      "voice": "Fifteen times forty hours is six hundred dollars a week.",
+      "elements": [
+        {"text": "$15 x 40 hours", "size": 80, "y": 820, "color": "soft", "at": 0.0},
+        {"count": [0, 600], "fmt": "${:,.0f}", "size": 230, "y": 1060, "color": "lime", "at": 1.6, "pop": true},
+        {"text": "a week", "size": 64, "y": 1190, "color": "white", "bold": false, "at": 1.6}
+      ]
+    },
+    {
+      "voice": "Times fifty two weeks, that's thirty one thousand, two hundred a year, before tax.",
+      "elements": [
+        {"text": "x 52 weeks", "size": 80, "y": 820, "color": "soft", "at": 0.0},
+        {"count": [600, 31200], "fmt": "${:,.0f}", "size": 200, "y": 1060, "color": "lime", "at": 1.4, "pop": true},
+        {"text": "a year, before tax", "size": 64, "y": 1190, "color": "white", "bold": false, "at": 1.4}
+      ]
+    },
+    {
+      "voice": "That's about two thousand six hundred a month.",
+      "elements": [
+        {"text": "Per month", "size": 80, "y": 820, "color": "soft", "at": 0.0},
+        {"text": "$2,600", "size": 230, "y": 1060, "color": "lime", "at": 1.0, "pop": true}
+      ]
+    },
+    {
+      "voice": "With the fifty thirty twenty rule: thirteen hundred for needs, seven eighty for wants, and five twenty to save.",
+      "elements": [
+        {"text": "50/30/20 rule", "size": 100, "y": 700, "color": "white", "at": 0.0},
+        {"text": "Needs   $1,300", "size": 80, "y": 900, "color": "white", "at": 2.2},
+        {"text": "Wants   $780", "size": 80, "y": 1030, "color": "white", "at": 3.8},
+        {"text": "Save   $520", "size": 110, "y": 1190, "color": "lime", "at": 5.2, "pop": true}
+      ]
+    },
+    {
+      "voice": "Save five twenty a month, and you hit ten thousand dollars in about nineteen months. Follow Penny Logic for the next paycheck.",
+      "elements": [
+        {"text": "$520 a month saved", "size": 80, "y": 800, "color": "white", "at": 0.0},
+        {"text": "= $10,000", "size": 160, "y": 1010, "color": "lime", "at": 2.4, "pop": true},
+        {"text": "in about 19 months", "size": 70, "y": 1120, "color": "white", "bold": false, "at": 2.4},
+        {"text": "Follow @PennyLogicMath", "size": 58, "y": 1320, "color": "soft", "at": 5.0}
+      ]
+    }
+  ]
+}
