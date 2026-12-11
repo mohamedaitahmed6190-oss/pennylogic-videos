@@ -13,6 +13,14 @@ Each Short is described by a JSON file in `specs/` (scenes, narration, on-screen
 `tools/render.py` for the format. Output: 1080x1920 MP4, free Piper voice (Ryan, en_US), original
 procedurally generated music (no samples, no copyright), loudness -14 LUFS.
 
+## Real footage (B-roll)
+
+`broll/` holds free Pexels clips (Pexels License, commercial use allowed), already cut to 1080x1920.
+Set `"broll": "<name>"` on each scene; the renderer lays a green tint over the clip and writes
+`out/<name>.credits.txt` -- paste that line at the end of the YouTube description to credit the
+photographers. `broll/credits.json` lists every clip and its source. Pick clips that match the
+scene (money, calculator, work/laptop, gold coins) and vary them between scenes.
+
 ## Publish
 
 1. Copy the MP4 into `uploads/` and push to `main`.

@@ -24,6 +24,9 @@ Spec format (JSON):
 - colors: white, lime, soft. y is the text baseline (frame is 1080x1920).
 - Scene length = narration length + 0.5 s (at least "min" seconds, default 2.5).
 - The last scene should be the outro (follow call to action).
+- Optional real footage: "broll": "<name>" on a scene (a file in broll/, without .mp4).
+  A green tint is laid over the clip so the text stays readable. Credits for the clips used
+  are written next to the output as <out>.credits.txt -- paste them in the YouTube description.
 """
 import json, os, subprocess, sys, tempfile, wave
 import numpy as np
@@ -58,8 +61,11 @@ def draw_text(ctx, s, size, y, color, bold=True, alpha=1.0, dy=0.0):
         size = size * (W - 80) / w
         ctx.set_font_size(size)
         xb, yb, w, h, xa, ya = ctx.text_extents(s)
+    x0 = (W - w) / 2 - xb
+    ctx.set_source_rgba(0, 0, 0, 0.45 * alpha)
+    ctx.move_to(x0 + 4, y + dy + 5); ctx.show_text(s)
     ctx.set_source_rgba(*COLORS.get(color, COLORS["white"]), alpha)
-    ctx.move_to((W - w) / 2 - xb, y + dy)
+    ctx.move_to(x0, y + dy)
     ctx.show_text(s)
 
 
@@ -145,13 +151,36 @@ def main(spec_path, out_path):
     dur = start
 
     video = os.path.join(tmp, "video.mp4")
+    use_broll = any("broll" in sc for _, _, sc in scenes)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); ctx = cairo.Context(surf)
-    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra",
-                           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset",
-                           "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", video], stdin=subprocess.PIPE)
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra",
+           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
+    credits = []
+    if use_broll:
+        clips, fc = [], []
+        cred = {c["file"]: c for c in json.load(open(os.path.join(ROOT, "broll", "credits.json")))}
+        last = None
+        for i, (s0, e0, sc) in enumerate(scenes):
+            name = sc.get("broll", last) or "money_counting_1"
+            last = name
+            cmd += ["-stream_loop", "-1", "-i", os.path.join(ROOT, "broll", name + ".mp4")]
+            fc.append(f"[{i+1}:v]trim=duration={e0-s0:.3f},setpts=PTS-STARTPTS,"
+                      f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1[b{i}]")
+            c = cred.get(name + ".mp4")
+            if c and c not in credits:
+                credits.append(c)
+        fc.append("".join(f"[b{i}]" for i in range(len(scenes))) + f"concat=n={len(scenes)}:v=1:a=0[bg]")
+        fc.append("[bg][0:v]overlay=format=auto,format=yuv420p[v]")
+        cmd += ["-filter_complex", ";".join(fc), "-map", "[v]", "-t", f"{dur:.3f}"]
+    cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", video]
+    ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for f in range(int(dur * FPS)):
         t = f / FPS
-        ctx.set_source_rgb(*BG); ctx.paint()
+        if use_broll:
+            ctx.set_operator(cairo.OPERATOR_CLEAR); ctx.paint(); ctx.set_operator(cairo.OPERATOR_OVER)
+            ctx.set_source_rgba(*BG, 0.62); ctx.paint()
+        else:
+            ctx.set_source_rgb(*BG); ctx.paint()
         ctx.set_source_rgba(*COLORS["lime"], 0.9); ctx.rectangle(0, 0, W * t / dur, 14); ctx.fill()
         draw_text(ctx, "PENNY LOGIC", 40, 1700, "soft", alpha=0.7)
         for s, e, sc in scenes:
@@ -187,6 +216,10 @@ def main(spec_path, out_path):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", fc, "-map", "0:v",
                     "-map", "[out]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-t", f"{dur:.2f}",
                     "-movflags", "+faststart", out_path], check=True)
+    if credits:
+        with open(os.path.splitext(out_path)[0] + ".credits.txt", "w") as fh:
+            fh.write("Stock footage (Pexels): " + "; ".join(
+                f"{c['photographer']} ({c['source']})" for c in credits) + "\n")
     print(f"done {out_path} {dur:.1f}s")
 
 
