@@ -22,3 +22,8 @@ fresh Pixabay footage (commit 0d72b42) and are queued by the one-off tasks for 2
 Topics already covered (do not repeat): hourly wages $15-$50 full math (long), Paycheck Math $15/hour (Ep.1),
 Paycheck Math $20/hour (Ep.2), subscriptions cost over 10 years, Paycheck Math $25/hour (Ep.3),
 $10 a day over 10 years, emergency fund 3 months, 5 daily habits cost + swaps (long), Paycheck Math $18/hour (Ep.7).
+
+Note 2026-12-12 08:20 UTC (daily run): vidIQ refused ep07 (draft bd9770d4 kept): today's 3 uploads were
+used by ep02-ep04. Limit resets at 08:00 UTC (midnight Pacific). The 2026-12-13 queue (ep05, long02, ep06)
+already fills those 3 slots, so ep07 likely goes on 2026-12-14. No new video made today. Also: the
+pennylogic-secrets repo could not be attached/cloned in this run (no Pixabay key), so fresh footage could not be fetched.
