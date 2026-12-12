@@ -8,9 +8,9 @@ Every new Short goes on the first free day that is at least 2 days after its upl
 |---|---|---|---|---|
 | 2026-12-11 14:00 | Long | What $15 to $50 an Hour Really Adds Up To (Full Paycheck Math) | D09TucdS5Xw | specs/long01_hourly_wages.json |
 | 2026-12-11 16:00 | Short | $15 an Hour = $31,200 a Year. Here's the Real Math | (Mohamed uploads by hand) | specs/ep01_15_per_hour.json (+ B-roll) |
-| 2026-12-12 16:00 | Short | $20 an Hour = $41,600 a Year. Here's the Real Math | (uploading 2026-12-12) | specs/ep02_20_per_hour.json |
-| 2026-12-13 16:00 | Short | 5 Subscriptions = $9,000. Here's the Math | (uploading 2026-12-12) | specs/ep03_subscriptions.json |
-| 2026-12-14 16:00 | Short | $25 an Hour = $52,000 a Year. Here's the Real Math | (uploading 2026-12-12) | specs/ep04_25_per_hour.json |
+| 2026-12-12 16:00 | Short | $20 an Hour = $41,600 a Year. Here's the Real Math | N4LKuv_SF7g | specs/ep02_20_per_hour.json |
+| 2026-12-13 16:00 | Short | 5 Subscriptions = $9,000. Here's the Math | IE_YQRQ67W8 | specs/ep03_subscriptions.json |
+| 2026-12-14 16:00 | Short | $25 an Hour = $52,000 a Year. Here's the Real Math | aLJOEVHbC_Y | specs/ep04_25_per_hour.json |
 | 2026-12-15 16:00 | Short | $10 a Day = $36,500. Here's the Math | (uploading 2026-12-13) | specs/ep05_10_a_day.json |
 | 2026-12-16 14:00 | Long | 5 Everyday Habits That Cost You $94,650 (The Real Math) | (uploading 2026-12-13) | specs/long02_habits.json |
 | 2026-12-16 16:00 | Short | Your Emergency Fund: $9,000? Here's the Math | (uploading 2026-12-13) | specs/ep06_emergency_fund.json |
